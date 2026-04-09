@@ -45,8 +45,9 @@ The platform logs all significant security events to ensure a forensic trail is 
 ## 5. System and Information Integrity (SI)
 
 ### SI-4: System Monitoring
-* **Technical Implementation:** * **Heuristic Analysis:** The system monitors for rapid-fire page requests or automated scraping behavior.
-    * **Integrity Checks:** The TypeScript frontend performs periodic self-checks to ensure the DOM has not been tampered with by browser extensions or print-to-PDF injectors.
+* **Technical Implementation:** 
+* **Heuristic Analysis:** The system monitors for rapid-fire page requests or automated scraping behavior.
+* **Integrity Checks:** The TypeScript frontend performs periodic self-checks to ensure the DOM has not been tampered with by browser extensions or print-to-PDF injectors.
 
 ### SI-7: Software, Firmware, and Information Integrity
 * **Technical Implementation:** All frontend assets utilize Subresource Integrity (SRI) hashes. Backend deployment uses signed container images to ensure that only authorized code is executed in the production environment.
