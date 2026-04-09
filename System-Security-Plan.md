@@ -1,4 +1,4 @@
-# Thing.pub System Security Plan (SSP)
+# System Security Plan (SSP)
 ## Framework Alignment: FedRAMP Moderate (NIST 800-53 Rev. 5)
 
 This document outlines the technical architecture and procedural controls for Thing.pub. By mapping project workflows to the **NIST 800-53 Rev. 5** control families, the platform ensures the integrity, confidentiality, and availability of high-value intellectual property.
