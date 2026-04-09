@@ -3,8 +3,6 @@
 
 This document outlines the technical architecture and procedural controls for Thing.pub. By mapping project workflows to the **NIST 800-53 Rev. 5** control families, the platform ensures the integrity, confidentiality, and availability of high-value intellectual property.
 
----
-
 ## 1. Access Control (AC)
 
 ### AC-2: Account Management
@@ -17,8 +15,6 @@ The system employs Attribute-Based Access Control (ABAC) rather than simple role
 
 ### AC-12: Session Termination
 * **Technical Implementation:** The system enforces automatic session invalidation after 15 minutes of inactivity. Furthermore, if browser "Developer Tools" are detected during a session, the connection is immediately severed to prevent DOM inspection.
-
----
 
 ## 2. Audit and Accountability (AU)
 
@@ -33,14 +29,10 @@ The platform logs all significant security events to ensure a forensic trail is 
 ### AU-9: Protection of Audit Information
 * **Technical Implementation:** Logs are written to an append-only PostgreSQL instance. The architecture utilizes a cryptographic hashing process where each log entry contains an HMAC linked to the previous entry, creating an immutable chain of custody.
 
----
-
 ## 3. Identification and Authentication (IA)
 
 ### IA-2 (1): Multi-Factor Authentication (MFA)
 * **Technical Implementation:** Authors are required to use TOTP or FIDO2 hardware keys. Readers are authenticated via Secure Magic Links combined with hardware fingerprinting, satisfying the requirement for multi-factor verification (Email access + Unique hardware profile).
-
----
 
 ## 4. System and Communications Protection (SC)
 
@@ -50,8 +42,6 @@ The platform logs all significant security events to ensure a forensic trail is 
 ### SC-28: Protection of Information at Rest
 * **Technical Implementation:** Each manuscript is encrypted using AES-256-GCM. Keys are managed via a dedicated Key Management Service (KMS) and are logically separated from the encrypted data volumes to maintain Separation of Duties.
 
----
-
 ## 5. System and Information Integrity (SI)
 
 ### SI-4: System Monitoring
@@ -60,8 +50,6 @@ The platform logs all significant security events to ensure a forensic trail is 
 
 ### SI-7: Software, Firmware, and Information Integrity
 * **Technical Implementation:** All frontend assets utilize Subresource Integrity (SRI) hashes. Backend deployment uses signed container images to ensure that only authorized code is executed in the production environment.
-
----
 
 ## Summary of Compliance Mapping
 
