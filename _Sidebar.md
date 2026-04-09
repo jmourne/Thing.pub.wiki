@@ -2,6 +2,11 @@
 * [[Home]]
 * [[Roadmap and Milestones]]
 
+### Sustainability & Ethics
+* [[AI, Piracy and Crawlers]]**
+* [[Support Model]]**
+* [[Financial Transparency]]**
+
 ### Security & Compliance
 * [[System Security Plan]]
 * [[NIST Control Mapping]]
