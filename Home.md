@@ -8,8 +8,7 @@ Navigate through the documentation to learn more about the secure manuscript dis
 
 ### Sustainability & Ethics
 * **[[AI, Piracy and Crawlers]]**: The promise and strategies for blocking LLM training, web scraping, and piracy.
-* **[[Support Model]]**: Details on the Pay What You Want (PWYW) philosophy to keep professional-grade security accessible to all authors regardless of income.
-* **[[Financial Transparency]]**: Real-time reporting on platform operating costs, infrastructure spending, and funding allocation.
+* **[[Financial Model: Pay What You Want (PWYW)]]**: Details on the Pay What You Want (PWYW) philosophy to keep the platform accessible to all authors regardless of income. Real-time reporting on platform operating costs, infrastructure spending, and funding allocation.
 
 ### Security & Compliance
 * **[[System Security Plan]]**: The primary security document detailing alignment with FedRAMP Moderate and NIST 800-53 standards.
