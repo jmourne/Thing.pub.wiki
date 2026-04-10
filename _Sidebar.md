@@ -5,7 +5,6 @@
 ### Sustainability & Ethics
 * [[AI, Piracy and Crawlers]]
 * [[Financial Model: Pay What You Want (PWYW)]]
-* [[Financial Transparency]]
 
 ### Security & Compliance
 * [[System Security Plan]]
