@@ -4,7 +4,7 @@
 
 ### Sustainability & Ethics
 * [[AI, Piracy and Crawlers]]
-* [[Support Model]]
+* [[Financial Model: Pay What You Want (PWYW)]]
 * [[Financial Transparency]]
 
 ### Security & Compliance
