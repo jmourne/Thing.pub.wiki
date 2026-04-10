@@ -1,5 +1,3 @@
-# AI, Piracy, and Crawlers: Technical Stance & Defense Strategy
-
 Author intellectual property is non-negotiable. This page details the technical hurdles implemented to prevent LLM training, automated scraping, and unauthorized distribution, while ensuring all platform-generated insights remain free of Generative AI influence.
 
 ## 1. Zero-AI Architecture & Deterministic Analytics
