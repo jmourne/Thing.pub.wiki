@@ -6,7 +6,6 @@ The platform operates on a fundamental **Non-AI Infrastructure**. All metrics an
 * **Deterministic Metrics**: Insights such as "Read Completions" or "Hangtime" are calculated using standard mathematical aggregation performed by the **Rust backend**. No Generative AI or predictive modeling is used.
 * **Technical Execution of Read Completions**: A `status_update` event is triggered when a reader's viewport intersects with the final element of a chapter, updating the `api.reader_progress` table.
 * **Technical Execution of Hangtime (Dwell-Time)**: The **TypeScript** viewer tracks the browser `visibilityState`. A timer increments only while the tab is active and focused. This data is sent to the **Rust kernel** to calculate active reading time.
-* **Human-Only Feedback**: Reader reviews are stored as raw text. There are no "AI Summaries"; authors receive the exact words of their readers.
 
 ## 2. Non-AI Sentiment & Comment Tracking
 Comment analysis is achieved without LLMs using string processing and statistical grouping:
