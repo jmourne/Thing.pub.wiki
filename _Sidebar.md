@@ -15,7 +15,7 @@
 * [[Backend Architecture (Rust)]]
 * [[Frontend Architecture (TS)]]
 * [[Frontend Architecture: Manuscript Ingestion & Parser]]
-* [[Database Schema]]
+* [[Database Architecture]]
 * [[API Reference]]
 
 ### Development & QA
