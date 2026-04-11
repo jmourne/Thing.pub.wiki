@@ -15,7 +15,7 @@ The system employs Attribute-Based Access Control (ABAC) rather than simple role
 ### AC-12: Session Termination
 * **Technical Implementation:** The system enforces inactivity timeouts to protect sensitive author and reader environments. 
 * **Current Baseline:** 15-minute timeout for Authors; 30-minute timeout for Readers.
-* **User Feedback & Community Governance:** We recognize that rigid timeout windows can create significant friction in the creative workflow. This control is currently **Open for Community Discussion.** We are exploring "Keep-Alive" heartbeats and Biometric Quick-Resume (WebAuthn) to balance FedRAMP alignment with real-world usability.
+* **User Feedback & Community Governance:** I recognize that rigid timeout windows can create significant friction in the creative workflow. This control is currently **Open for Community Discussion.** I'm exploring "Keep-Alive" heartbeats and Biometric Quick-Resume (WebAuthn) to balance FedRAMP alignment with real-world usability.
 
 ## 2. Audit and Accountability (AU)
 
