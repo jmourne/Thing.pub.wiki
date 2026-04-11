@@ -18,7 +18,7 @@ Navigate through the documentation to learn more about the secure manuscript dis
 ### Technical Documentation
 * **[[Backend Architecture (Rust)]]**: Details on the Micro-Enclave security kernel, Supabase integration, and cryptographic logic.
 * **[[Frontend Architecture (TS)]]**: Information on the reader viewer, author dashboard, and metrics.
-* **[[Database Schema]]**: PostgreSQL table structures, Row-Level Security (RLS) policies, and data relationships.
+* **[[Database Architecture]]**: PostgreSQL table structures, Row-Level Security (RLS) policies, and data relationships.
 * **[[API Reference]]**: Technical specifications for internal communication between the TypeScript frontend and the Rust backend.
 
 ### Development & QA
