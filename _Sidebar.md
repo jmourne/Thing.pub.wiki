@@ -14,7 +14,7 @@
 ### Technical Documentation
 * [[Backend Architecture (Rust)]]
 * [[Frontend Architecture (TS)]]
-* [[Frontend Architecture: Manuscript Ingestion & Parser]]
+* [[Manuscript Ingestion & Parser]]
 * [[Database Architecture]]
 * [[API Reference]]
 
