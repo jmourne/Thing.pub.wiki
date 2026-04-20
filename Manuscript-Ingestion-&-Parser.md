@@ -6,9 +6,9 @@ To ensure structural integrity for line-level commenting and to mitigate binary-
 
 | Format | Support Status | Rationale |
 | :--- | :--- | :--- |
-| **.docx** | **Supported** | Industry standard; structured XML allows for reliable, lossless extraction of text and assets. |
-| **.epub** | **Supported** | Semantic HTML structure provides excellent preservation of chapter boundaries and media. |
-| **.pdf** | **Not Supported** | Fixed-layout format hides semantic structure; high risk of embedded malicious objects. |
+| **.docx** | ✅ **Supported** | Industry standard; structured XML allows for reliable, lossless extraction of text and assets. |
+| **.epub** | ✅ **Supported** | Semantic HTML structure provides excellent preservation of chapter boundaries and media. |
+| **.pdf** | ❌ **Not Supported** | Fixed-layout format hides semantic structure; high risk of embedded malicious objects. |
 
 ## 3. Backend: The Sanitization Pipeline
 Handled entirely by the Rust security kernel (`Thing-Guard`) to ensure raw containers never reach long-term storage in the `api` schema.
