@@ -2,7 +2,7 @@
 The Manuscript Ingestion engine converts user-provided document formats into a secure, deterministic Markdown-based schema. To maintain the platform's strict Intellectual Property (IP) protection standards, all intake follows a "Convert-and-Purge" lifecycle. This process utilizes an **Immutable Pointer Architecture**: the author's original work (text and assets) is preserved without modification, while security is enforced through sandboxed verification and shadow mapping.
 
 ## 2. Intake Format Policy
-To ensure structural integrity for line-level commenting and to mitigate binary-level security risks, Thing.pub enforces strict format limitations:
+To ensure structural integrity for line-level commenting and to mitigate binary-level security risks, Thing.pub enforces the following format limitations for upload:
 
 | Format | Support Status | Rationale |
 | :--- | :--- | :--- |
