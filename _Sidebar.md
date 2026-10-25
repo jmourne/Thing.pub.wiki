@@ -1,6 +1,6 @@
 ### Project Overview
 * [[Home]]
-* [[Roadmap and Milestones]]
+* [Roadmap and Milestones](https://thing.pub/roadmap)
 
 ### Sustainability & Ethics
 * [[AI, Piracy and Crawlers]]
@@ -27,4 +27,4 @@
 ### Support & FAQ
 * [[Author User Manual]]
 * [[Reader Troubleshooting]]
-* [[FAQ]]
+* [FAQ](https://thing.pub/faq)
