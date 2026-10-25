@@ -4,7 +4,7 @@ Security and intellectual property protection should not be a luxury reserved fo
 The platform operates on a **Pay What You Want (PWYW)** model. This approach removes financial barriers to entry while allowing the community to sustain infrastructure costs.
 
 * **Accessibility First**: Every author receives full access to the security kernel, **AES-256-GCM** encryption, and anti-piracy measures regardless of financial status.
-* **Voluntary Contribution**: Authors who find value in the platform and have the financial means can contribute a monthly or one-time amount of their choosing.
+* **Voluntary Contributions**: users who find value in the platform and have the financial means can contribute a monthly or one-time amount of their choosing. There are also opportunities to purchase in-app cosmetics that further customize the look and feel of the platform, without impacting functionality and directly go back into supporting Thing.pub operations.
 * **Grassroots Sustainability**: Contributions go directly toward covering the **PostgreSQL** database hosting, **API Gateway** traffic, and the compute resources required to maintain the **Rust** security kernel.
 
 ## 2. Feature Parity
