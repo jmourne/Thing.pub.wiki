@@ -20,16 +20,17 @@ To maintain extreme financial transparency and trust integrity, the following st
 ## 4. Infrastructure Cost Transparency
 The **Pay What You Want (PWYW)** model is designed to reach a break-even point through community support. Because the platform avoids the technical debt and security risks of self-hosting, these contributions fund high-availability managed services.
 * **Break-Even Goal**: With approximately 10 supporting authors contributing an average of $5/month, the platform's baseline infrastructure is 100% funded.
-* **Surplus Policy**: Any contributions that exceed the monthly infrastructure baseline are held in a **Reserve**. These funds are used exclusively to upgrade **PostgreSQL storage** and **Compute RAM** as the manuscript library expands, add more support for authors and readers, or expand development.
-* **Financial Transparency (Public Registrar)**: To ensure complete transparency on where monies are used all platform costs and contribution balances are visible in the **Public Registrar** which will be found on _fund.thing.pub_.
+* **Surplus Policy**: Any contributions that exceed the monthly infrastructure baseline are held in a **Reserve**. These funds are used exclusively to upgrade **PostgreSQL storage** and **Compute RAM** as the manuscript library expands, add more support for authors and readers, or expand development. As of October 2026, excess funds are also being allocated to the Thing.pub Debut Author Scholarship. More details will be posted on that soon.
+* **Financial Transparency (Public Ledge)**: To ensure complete transparency on where monies are used all platform costs and contribution balances are visible in the **[Public Legder](https://thing.pub/ledger)**.
 
 | Service Component | Estimated Cost | Purpose |
 | :--- | :--- | :--- |
 | **Supabase Pro Tier** | $25/month | PostgreSQL hosting, Auth engine, and NIST-compliant backups. |
 | **Compute Engine** | $10 - $20/month | Maintaining the Rust security kernel and API Gateway availability. |
-| **Operations** | ~$5/month | Domain maintenance and transactional email for recovery. |
+| **Operations** | ~$15/month | Domain maintenance and transactional emails. |
 
-#### Total Monthly Baseline: ~$40 - $50
+#### Total Monthly Infrastructure Baseline: ~$60
+Additional monthly costs are not included. View the **[Public Legder](https://thing.pub/ledger)** for exact spend.
 
 ## 5. How to Support
-Support is handled through integrated, low-fee payment processors. Users may toggle a support level at any time through the dashboard. This model relies on the community—if the platform helps protect a manuscript and assists with a successful launch, contributions help keep the infrastructure available. More on this will come as the platform exits the Alpha release phase.
+Support is handled through integrated, low-fee payment processors. Users may toggle a support level at any time through the dashboard. This model relies on the community—if the platform helps protect a manuscript and assists with a successful launch, contributions help keep the infrastructure available.
