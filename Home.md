@@ -31,4 +31,4 @@ Navigate through the documentation to learn more about the secure manuscript dis
 ### Support & FAQ
 * **[[Author User Manual]]**: A guide for writers on how to upload, protect, and track manuscripts.
 * **[[Reader Troubleshooting]]**: Help for readers regarding access, navigating the platform and using the secure viewer.
-* **[[FAQ]]**: Answers to common questions regarding security, privacy, and general platform usage.
+* **[[FAQ](https://thing.pub/faq)]**: Answers to common questions regarding security, privacy, and general platform usage.
